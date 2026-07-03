@@ -346,7 +346,7 @@ All routes require `Authorization: Bearer <accessToken>` except auth endpoints.
 
 ```bash
 # 1. Clone
-git clone <your-repo-url>
+git clone https://github.com/neerajtirumalasetty/Chit-Chat
 cd chat-app
 
 # 2. Backend
