@@ -7,8 +7,6 @@ Built in phases for personal learning — architecture, design decisions, and tr
 
 ## Screenshots
 
-## Screenshots
-
 <table>
   <tr>
     <td><img src="/screenshots/login_ss.png" width="450"></td>
