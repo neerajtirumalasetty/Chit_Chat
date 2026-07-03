@@ -1,0 +1,45 @@
+services:
+  - type: web
+    name: chat-app-backend
+    runtime: node
+    region: oregon
+    plan: free
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: node server.js
+    healthCheckPath: /api/health
+
+    envVars:
+      - key: NODE_ENV
+        value: production
+
+      # --- MongoDB Atlas ---
+      # Paste your full Atlas connection string here in the Render dashboard.
+      # Example: mongodb+srv://user:pass@cluster0.abc.mongodb.net/chat-app?retryWrites=true&w=majority
+      - key: MONGO_URI
+        sync: false
+
+      # --- JWT ---
+      # Generate strong random secrets, e.g.: node -e "console.log(require('crypto').randomBytes(64).toString('hex'))"
+      - key: JWT_SECRET
+        sync: false
+      - key: JWT_REFRESH_SECRET
+        sync: false
+      - key: JWT_ACCESS_EXPIRES
+        value: 15m
+      - key: JWT_REFRESH_EXPIRES
+        value: 7d
+
+      # --- Cloudinary ---
+      - key: CLOUDINARY_CLOUD_NAME
+        sync: false
+      - key: CLOUDINARY_API_KEY
+        sync: false
+      - key: CLOUDINARY_API_SECRET
+        sync: false
+
+      # --- CORS ---
+      # Set this AFTER you deploy the frontend to Vercel and know its URL,
+      # e.g.: https://your-app.vercel.app
+      - key: CLIENT_URL
+        sync: false
