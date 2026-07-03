@@ -7,10 +7,18 @@ Built in phases for personal learning — architecture, design decisions, and tr
 
 ## Screenshots
 
-![Login](/screenshots/login_ss.png)
-![Signup](/screenshots/signup_ss.png)
-![Chat](/screenshots/chat_ss.png)
-![Settings](/screenshots/settings_ss.png)
+## Screenshots
+
+<table>
+  <tr>
+    <td><img src="/screenshots/login_ss.png" width="450"></td>
+    <td><img src="/screenshots/signup_ss.png" width="450"></td>
+  </tr>
+  <tr>
+    <td><img src="/screenshots/chat_ss.png" width="450"></td>
+    <td><img src="/screenshots/settings_ss.png" width="450"></td>
+  </tr>
+</table>
 
 ---
 
